@@ -4399,3 +4399,51 @@ a.rules {
     border: none !important;
     background: transparent !important;
 }
+@media (max-width: 768px) {
+
+  .header-nav {
+    position: relative !important;
+    right: 172px !important;   /* Increase to move further left */
+  }
+
+}
+@media (max-width: 768px) {
+
+  .search-bar {
+    position: relative !important;
+    top: 47px !important;      /* Move up */
+    left: -47px !important;     /* Move left */
+  }
+
+}
+@media (max-width: 768px) {
+
+  .search-bar .search-form {
+    width: calc(100% + 40px) !important;
+    margin-left: -5px !important;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .logo {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 99999 !important;
+    left: -30px !important;
+  }
+
+  #header .header-nav .nav-item {
+    margin-left: 17px !important;
+  }
+
+  .logo img {
+    display: block !important;
+    width: 110px !important;
+    max-width: 110px !important;
+    height: auto !important;
+  }
+
+}

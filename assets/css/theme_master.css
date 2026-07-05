@@ -350,3 +350,10 @@ typeahead-container.dropdown-menu a:hover {
   align-items: center !important;
   gap: 4px !important;
 }
+
+@media (max-width: 768px) {
+  #header .search-bar {
+   
+    margin-left: -107px !important;
+  }
+}
