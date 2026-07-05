@@ -1,0 +1,782 @@
+/*:root {
+    --theme-primary: #ffffff !important;
+    --theme-secondary: #4caf50;
+    --theme-opacity: #4caf50;
+}
+.signUpUi .col-12.text-center.pt-3{
+    background:#fff;
+    padding-bottom: 12px;
+}*/
+body{
+    background: transparent !important;
+}
+.error{
+    color: red;
+    font-size: 15px !important;
+}
+.main-logo{
+    width: 180px !important;
+}
+#alert {
+    margin: 0 auto;
+    position: absolute;
+    right: 0;
+    top: 65px;
+    left: 0;
+    width: 20%;
+    text-align: center;
+    z-index: 9;
+    padding: 1px 5px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+}
+#addAccountButton{
+    margin-left: 0;
+    border-radius: 50px;
+    color: #000;
+    background: none;
+    font-size: 13px;
+    border: 1px solid #eee;
+    padding: 5px 7px;
+    transition: 0.9s;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+#addAccountButton::before{
+    content: '+';
+    margin-right: 5px;
+    height: 20px;
+    width: 20px;
+    display: inline-block;
+    background: var(--theme-primary);
+    color: #fff;
+    border-radius: 50px;
+    line-height: 17px;
+    font-weight: 500;
+    vertical-align: bottom;
+}
+#addAccountButton:hover{
+    border-color: var(--theme-primary);
+    color: var(--theme-secondary);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+#alert{
+    margin: 0 auto;
+    position: absolute;
+    right: 0;
+    left: 0;
+    width: 20%;
+    text-align: center;
+    z-index: 9;
+}
+.signUpUi .main-logo{
+    width: 100px !important;
+    margin-bottom: 5px;
+}
+.signUpUi form{
+    box-shadow: none;
+    transition: all 0.3s ease;
+    /* border-radius: 5px; */
+    padding: 40px;
+    padding-bottom: 0;
+    background: none;
+    border: none;
+}
+.signUpUi form:hover{
+    box-shadow: none !important;
+}
+.signUpUi form small{
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+}
+.signUpUi form .form-group label{
+    font-size: 13px;
+    margin: 0;
+    margin-left: 11px;
+    display: none;
+}
+.signUpUi form .form-group input{
+/*    color:var(--theme-secondary);*/
+    color: #fff;
+    background: #0000003b;
+    border-radius: 5px;
+    border: 1px solid #e5e5e5;
+    font-size: 13px;
+    height: 45px;
+    background: none;
+    /* border: none; */
+    /* border-bottom: 1px solid #ddd; */
+    /* border-radius: 0; */
+    text-align: left;
+}
+.signUpUi form .form-group input::placeholder{
+    color: #999 !important;
+    text-transform:capitalize;
+    font-weight:800;
+}
+#resend_otp{
+    background: #eee;
+    font-size: 10px;
+    margin-right: 0;
+    padding: 3px 5px;
+    width: auto;
+    border: 1px solid var(--theme-primary);
+    color: var(--theme-primary);
+}
+#resend_otp:hover{
+    background: var(--theme-primary);
+    color: #fff;
+}
+#signup_submit{
+    width: 40%;
+}
+.signUpUi form .form-group .form-control:focus {
+/*    color: var(--theme-secondary);*/
+    color: #000;
+    background: #f3f3f3;
+    outline: 0;
+    box-shadow: none;
+    border-color: #f3f3f3;
+}
+.input-group-text{
+    background: none;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    border-radius: 0;
+    color: #fff;
+}
+.signUpUi form .form-group{
+    margin-bottom: 20px;
+}
+.signUpUi form .custom-control-input:checked~.custom-control-label::before {
+    color: #fff;
+    border-color: var(--theme-primary);
+    background-color: var(--theme-primary);
+}
+.signUpUi form .custom-control-input:focus~.custom-control-label::before {
+    box-shadow: 0 0 0 0.2rem var(--theme-opacity);
+}
+.signUpUi form .custom-control-label{
+    font-size: 14px;
+    color: #fff;
+}
+div.signUpUi form .btn-primary{
+    width: 100% !important;
+    line-height: 3;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin: 0 auto;
+    margin-top: 20px !important;
+    display: block;
+    border-color: var(--theme-secondary);
+    background: var(--theme-secondary);
+}
+.signUpUi form .btn-primary:hover{
+    background: var(--theme-secondary);
+}
+.signUpUi form .form-group label{
+    font-size: 13px;
+    margin: 0;
+    margin-left: 11px;
+    display: none;
+}
+
+.logo-section{
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed var(--theme-secondary);
+    text-align: left !important;
+}
+.logo-section h2{
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0.8rem 0;
+}
+.logo-section .btn-info{
+    background: #008f00;
+    border-color: #008f00;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 25px;
+}
+
+.bankingUi .card{
+    background: #fff;
+    box-shadow: none;
+    border: 1px solid #eee;
+    -webkit-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    border-radius: 25px;
+    padding: 5px;
+    margin-bottom: 12px;
+}
+.bankingUi .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 5px 0 #ddd;
+}
+.bankingUi .card .card-title{
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    margin-bottom: 25px;
+}
+.bankingUi .card .card-title:after{
+    content: "";
+    width: 20%;
+    display: block;
+    background: #d5d5d5;
+    height: 1px;
+    margin: 0 auto;
+    bottom: -7px;
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+.bankingUi .card .card-body{
+    text-align: center;
+}
+.bankingUi .card .card-body p{
+    margin-bottom: 2px;
+}
+.bankingUi .card .card-text{
+    font-weight: 300;
+    font-size: 15px;
+    position: relative;
+    margin-bottom: 2px;
+    text-align: left;
+    padding: 2px 8px;
+    color: #222;
+}
+.bankingUi .card .card-text:hover{
+    color: #000;
+}
+.bankingUi .account-data{background: #f3f2f6;padding: 15px;border-radius: 15px;margin-bottom: 10px;}
+.bankingUi .account-data img{
+    margin-top: 10px;
+    width: 150px;
+}
+.bankingUi .card .card-text button{
+    border: 1px solid #f3f2f6;
+    background: none;
+    padding: 0;
+    font-size: 15px;
+    position: absolute;
+    right: 10%;
+    color: var(--theme-secondary);
+    width: 20px;
+    height: 20px;
+    margin-bottom: 10px;
+}
+.bankingUi .card .card-text button:hover{
+    color: var(--theme-primary);
+}
+.bankingUi .card .btn-primary{
+    border-color: var(--theme-secondary);
+    background: var(--theme-secondary);
+    text-align: center;
+    margin: 0 auto;
+}
+.bankingUi .card .btn-primary:hover{
+    box-shadow: 0 0 10px 5px #ddd;
+    background: none;
+    color: var(--theme-secondary);
+}
+.bankingUi .account-table{
+    padding: 10px;
+    border-radius: 16px;
+    background: #fff;
+}
+.bankingUi .table{
+    width: 100%;
+    overflow-y: overlay;
+    max-height: 585px;
+    display: inline-block;
+    border: none;
+    margin-bottom: 0;
+}
+.bankingUi .table thead th{
+    padding: 7px;
+    text-align: center;
+    border: none;
+    background: var(--theme-secondary);
+    color: #fff;
+    font-size: 12px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+}
+.bankingUi .table tbody td{
+    padding: 7px;
+    text-align: center;
+    font-size: 13px;
+    white-space: nowrap;
+    border-color: #f5f5f5;
+}
+.bankingUi .table tbody tr:nth-child(odd){
+    background: #fff;
+}
+.bankingUi .table tbody tr:nth-child(even){
+    background: #f9f9f9;
+}
+.bankingUi .table tbody tr:hover{
+    background: #F3F2F6;
+}
+.bankingUi .table .badge-success{
+    background: none;
+    border: 1px solid #28a745;
+    color: #28a745;
+    padding: 5px 0;
+    width: 70px;
+    text-transform: uppercase;
+}
+.bankingUi .table .badge-success:hover{
+    background: #28a745;
+    color: #000;
+}
+.bankingUi .table .badge-warning{
+    background: none;
+    border: 1px solid #ffc107;
+    color:#ffc107;
+    width: 70px;
+    padding: 5px 0;
+    text-transform: uppercase;
+}
+.bankingUi .table .badge-warning:hover{
+    background: #ffc107;
+    color: #000;
+}
+.bankingUi .table .badge-danger{
+    background: none;
+    border: 1px solid #dc3545;
+    color:#dc3545;
+    width: 70px;
+    padding: 5px 0;
+    text-transform: uppercase;
+}
+
+.bankingUi .table .badge-danger:hover{
+    background: #dc3545;
+    color: #000;
+}
+.bankingUi .nav-tabs button{
+    font-size: 14px;
+    background: none;
+    border-radius: 15px;
+    border: 1px solid #d5d5d5;
+    cursor: pointer;
+    margin: 0 5px;
+}
+.bankingUi .nav-tabs button.active,
+.bankingUi .nav-tabs button.active:hover{
+    background: var(--theme-secondary);
+    color: #fff;
+}
+.bankingUi .nav-tabs button:hover{
+    background: #F3F2F6;
+}
+.bankingUi .nav-tabs button img{
+    /* height: 25px; */
+    display: block;
+    margin: 0 auto;
+    width: 40px;
+    object-fit: contain;
+}
+.bankingUi .nav-tabs button.active img{
+    filter: invert(1);
+}
+.bankingUi .nav-tabs{
+    justify-content: center;
+    margin-bottom: 10px;
+    border: none;
+    background: #fff;
+    flex-wrap: nowrap;
+    border-radius: 15px;
+    padding: 10px 0;
+    border-bottom: 5px solid #e4e4e4;
+}
+.bankingUi form{
+    position: relative;
+}
+.bankingUi form::before{
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #d5d5d5;
+    position: absolute;
+    left: -15px;
+    top: 0;
+}
+.withdrawalForm::before{
+    display: none;
+}
+.bankingUi form .depositBtn{
+    background: #00b800;
+    border-color: #00b800;
+    padding: 10px 30px;
+    text-transform: uppercase;
+    font-weight: 200;
+    border-radius: 2px;
+    width: 100%;
+}
+.bankingUi form .depositBtn:hover{
+    background: green;
+}
+.bankingUi form .withdrawBtn{
+    background: #b80000;
+    border-color: #b80000;
+    padding: 10px 30px;
+    text-transform: uppercase;
+    font-weight: 200;
+    border-radius: 2px;
+    width: 100%;
+    margin-top: 10px;
+}
+.bankingUi form .withdrawBtn:hover{
+    background: red;
+}
+.bankingUi form label{
+    text-align: left;
+    display: inherit;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}
+.bankingUi form input{
+    border-radius: 5px;
+    font-size: 13px;
+    color: #000;
+    font-weight: 300;
+    height: 50px;
+    text-align: left;
+}
+.bankingUi form .btn-group{
+    margin-top: 10px;
+}
+.bankingUi form .btn-group button{
+    border: none;
+    background: var(--theme-secondary);
+    color: #fff;
+    font-size: 12px;
+    border-radius: 5px;
+    padding: 8px 0;
+    cursor: pointer;
+    width: 32%;
+    margin-bottom: 2px;
+}
+.bankingUi form .btn-group{}
+.bankingUi form .btn-group{
+    display: block;
+    text-align: left;
+}
+.bankingUi form .form-check{
+    /* padding: 0; */
+}
+.bankingUi form .form-check input{
+    display: block;
+    height: auto;
+}
+.bankingUi form .custom-control-label{
+    font-size: 13px;
+}
+.bankingUi form .custom-control-label a{
+    color: var(--theme-secondary);
+}
+.bankingUi form .custom-control-input:checked~.custom-control-label::before {
+    color: #fff;
+    border-color: #000 !important;
+    background-color: #000 !important;
+}
+.bankingUi form .custom-control-input:focus~.custom-control-label::before {
+    box-shadow: 0 0 0 0.2rem var(--theme-opacity);
+}
+/*modal*/
+.modal .modal-content{
+    background: #f3f2f6;
+    border: none;
+    box-shadow: 0 0 5px 0 var(--theme-primary);
+}
+.modal .modal-header{
+    border: none;
+    background: var(--theme-primary);
+}
+.modal .modal-header .modal-title{
+    font-size: 16px;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+    color: #fff;
+}
+.modal .modal-header .close{position: absolute;right: 5px;top: 0;color: #fff;opacity: 1;box-shadow: none;text-shadow: none;font-weight: 100;font-size: 20px;}
+.modal form .form-group{
+}
+.modal form .form-group label{font-size: 13px;text-transform: uppercase;}
+.modal form .form-group input{border: none;background: none;border-bottom: 1px solid #ddd;border-radius: 0;font-size: 13px;}
+.modal form .form-group{
+}
+
+.modal .modal-footer{
+    border: none;
+    background: var(--theme-primary);
+    margin: 0 auto;
+    text-align: center;
+    display: block;
+}
+.modal .btn-secondary{
+}
+.modal .btn-info{
+    background: #fff;
+    border-color: #fff;
+    color: var(--theme-primary);
+}
+.modal .btn-info:hover{
+    background: var(--theme-primary);
+    color: #fff;
+    border-color: #fff;
+}
+/*modal*/
+
+.bankingUi input[type="file"]{
+    border: none;
+    padding: 0;
+    height: auto !important;
+}
+.bankingUi input::file-selector-button {
+    background-image: linear-gradient(
+            to right,
+            var(--theme-secondary),
+            var(--theme-secondary),
+            var(--theme-secondary) 100%,
+            var(--theme-secondary) 200%
+    );
+    background-position-x: 0%;
+    background-size: 100%;
+    border: 0;
+    border-radius: 2px !important;
+    color: #fff;
+    padding: 5px 10px;
+    text-shadow: 0 1px 1px #333;
+    transition: all 0.25s;
+}
+.bankingUi input::file-selector-button:hover {
+    background-position-x: 100%;
+    transform: scale(1.05);
+}
+input.form-control:-webkit-autofill,
+input.form-control:-webkit-autofill:hover,
+input.form-control:-webkit-autofill:focus,
+input.form-control:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px #EAEDF3 inset !important;
+    -webkit-text-fill-color: #000;
+}
+div.iti--separate-dial-code .iti__selected-flag{
+    background-color: rgb(255 255 255 / 5%);
+}
+div.iti__arrow {
+    border-top: 4px solid #999 !important;
+}
+h4.head-title{
+    text-align: left;
+    color: #fff;
+    font-style: italic;
+    font-size: 16px;
+    padding-left: 26px;
+    margin: 0;
+    display: none;
+}
+h4.head-title::after{
+    content:" Now,";
+}
+div.iti--separate-dial-code .iti__selected-dial-code{
+    color: #999;
+}
+div.signUpUi {
+    background: var(--theme-primary);
+    background-size: cover !important;
+    background-position: center;
+    /* border: none !important; */
+    font-family: sans-serif;
+    width: 430px;
+    position: absolute;
+    max-width: 430px;
+    min-height: 90%;
+    max-height: 90%;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    padding: unset !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+    border: 2px solid #fff;
+}
+div.signUpNew_info span{
+    border: none !important;
+}
+.signUpNew_info a{
+    /* text-decoration: none !important; */
+    text-transform: capitalize;
+    color: #fff !important;
+    font-weight: 500;
+    font-size: 14px !important;
+}
+.signUpNew_info {
+    display: block !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+    color: #fff !important;
+    margin: 15px 0 !important;
+    padding-left: 0 !important;
+    font-size: 14px;
+    width: 100% !important;
+}
+.signUpUi .row.mx-0 .col-4 img {
+    width: 70%;
+    margin: 0 auto;
+    display: block;
+}
+@media (max-width: 767px){
+    .signUpUi .col-12.px-0 img {
+        width: 60%;
+        display: block;
+        margin: 0 auto;
+    }
+    div.signUpUi {
+        overflow: hidden;
+        min-height: 90%;
+        width: 90%;
+        border-radius: 10px;
+        justify-content: center;
+    }
+    h4.head-title{
+        padding-left: 10px !important;
+    }
+    .signUpNew_info{
+        margin: 5px 0 !important;
+    }
+    .signUpUi form{
+        padding:0 20px 0 20px;
+        padding-bottom: 0;
+    }
+    .signUpUi form .form-group{
+        margin-bottom:5px;
+    }
+    #alert{
+        width: 95%;
+    }
+    .bankingUi .container-fluid{
+        padding: 0;
+    }
+    .bankingUi .row{
+        margin: 0;
+    }
+    .bankingUi .row .col-md-8,
+    .bankingUi .row .col-md-4,
+    .bankingUi .row .col-md-12,
+    .bankingUi .row .col-md-6,
+    .bankingUi .row .col-md-11{
+        padding: 0 3px;
+    }
+    .bankingUi .modal-body,
+    .bankingUi .modal-footer{
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .bankingUi .account-data{
+        padding: 5px;
+    }
+    .bankingUi .account-data p{
+        font-size: 12px !important;
+    }
+    .bankingUi form input{
+        height: 40px;
+    }
+    .bankingUi .form-group{
+        margin-bottom: 10px;
+    }
+    /*New Added*/
+    .signUpUi form .form-group input {
+    }
+    .signUpUi form .form-group input::placeholder{
+        color: #999 !important;
+        text-transform:capitalize;
+        font-weight:800;
+    }
+    .signUpUi form .btn-primary {
+        border-radius: 0;
+    }
+    .signUpUi form .input-group-prepend {
+        /* padding: 0.375rem 0; */
+        border-bottom: 1px solid #ddd;
+    }
+    .signUpUi form .input-group-text {
+        /* padding: 0 0.7rem; */
+        border: none;
+    }
+    .bankingUi .card .card-body{
+        padding: 10px;
+    }
+    .signUpUi form button.btn-primary{
+        width: 100% !important;
+        border-radius: 7px;
+        font-size: 13px;
+    }
+    /*New Added*/
+
+    .bankingUi .card{
+        margin-bottom: 5px;
+        padding: 2px;
+    }
+    .bankingUi .nav-tabs button{
+        padding: 10px 5px;
+        font-size: 12px;
+        margin: 0 5px;
+    }
+    .bankingUi form::before{
+        width: 100%;
+        height: 1px;
+        top: 4px;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    .bankingUi form .btn-group button{
+        padding: 5px 0;
+        width: 32%;
+        margin-bottom: 3px;
+    }
+    .bankingUi .nav-tabs button img{
+        width: 25px;
+    }
+    .bankingUi form .depositBtn{
+        display: block;
+        width: 100%;
+        padding: 9px;
+    }
+}
+.iti {
+    width: 100% !important;
+}
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #780018 !important;
+}
+
+.modal-dialog.signup_modal,
+.modal-content,
+.modal-body {
+    background: #780018 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
