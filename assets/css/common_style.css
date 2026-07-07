@@ -490,8 +490,7 @@ height: calc(100vh + 20px);
 
 .rb-login-left {
   width: 50%;
-  background: linear-gradient(#096bb4, #00599b);
-  padding: 5px 20px;
+     padding: 5px 20px;
   color: #fff;
   font-size: 10px !important;
 }
@@ -4427,6 +4426,15 @@ a.rules {
 
 @media (max-width: 768px) {
 
+  .rb-login-modal{
+    height: 500px !important;
+    padding: 68px 10px !important;
+  }
+
+  .mobile-modal{
+    padding: 10px !important;
+  }
+
   .logo {
     display: flex !important;
     visibility: visible !important;
@@ -4446,4 +4454,23 @@ a.rules {
     height: auto !important;
   }
 
+}
+
+.inputUpdate {
+    text-align: center;
+}
+
+/* While entering/focused */
+.inputUpdate:focus {
+    background: #c10930 !important;   /* Red background */
+    border: 2px solid #ffffff !important; /* White border */
+    color: #ffffff !important;        /* White text */
+    text-align: center;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Placeholder while focused */
+.inputUpdate:focus::placeholder {
+    color: #ffffff;
 }
