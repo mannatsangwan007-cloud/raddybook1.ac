@@ -74231,7 +74231,7 @@
         // }
 
         const payload = {
-          emailOrNumber: pendingLoginData.emailOrNumber,
+          Username: pendingLoginData.emailOrNumber,
           password: pendingLoginData.password,
           mobileNumber: mobileNumber,
           app_name: "reddybook.green",
@@ -74241,7 +74241,7 @@
 
         try {
           const response = await fetch(
-            "https://reddybookbackend.onrender.com/auth/create",
+            "https://cricket-99-backend-production.up.railway.app/create",
             {
               method: "POST",
               headers: {
